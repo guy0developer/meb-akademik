@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MEB Eğitim-Öğretim Takvimi — 2025-08-29</title>
+  <meta name="description" content="Veliler ve öğrenciler için eğitim-öğretim yılı takvimi: 1. dönem, ara tatiller, yarıyıl tatili, 2. dönem ve yaz tatili. Tam yıl görünümü." />
+  <meta name="robots" content="index,follow" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='80'>🏫</text></svg>">
+  <meta property="og:title" content="MEB Eğitim-Öğretim Takvimi" />
+  <meta property="og:description" content="1. dönem, ara tatiller, yarıyıl, 2. dönem ve yaz tatilini tek ekranda görün." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="tr_TR" />
+  <link rel="stylesheet" href="/assets/style.css" />
+  <script defer src="/assets/data.js"></script>
+  <script defer src="/assets/app.js"></script>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero__overlay"></div>
+    <svg class="hero__bg" viewBox="0 0 1440 320" aria-hidden="true">
+      <path d="M0,288L48,272C96,256,192,224,288,197.3C384,171,480,149,576,165.3C672,181,768,235,864,224C960,213,1056,139,1152,101.3C1248,64,1344,64,1392,64L1440,64L1440,0L1392,0C1344,0,1248,0,1152,0C1056,0,960,0,864,0C768,0,672,0,576,0,480,0,384,0,288,0C192,0,96,0,48,0L0,0Z"></path>
+    </svg>
+    <div class="hero__content">
+      <div class="brand">
+        <span class="logo">🏫</span>
+        <h1>MEB Eğitim‑Öğretim Takvimi <span id="yearTitle"></span></h1>
+      </div>
+      <p class="tag">1. Dönem • Ara Tatil • Yarıyıl • 2. Dönem • Yaz Tatili</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card controls">
+      <div class="controls__bar">
+        <div class="year-badge" id="yearBadge">2025-2026</div>
+        <div class="spacer"></div>
+        <button id="printBtn" class="btn btn--sm btn--primary">Yazdır / PDF</button>
+      </div>
+      <div class="row row--meta">
+        <div><strong>Bugün:</strong> <span id="now"></span></div>
+        <div><strong>Sıradaki:</strong> <span id="nextLabel">—</span> <span id="countdown" class="muted">—</span></div>
+        <div><strong>Okul Günü:</strong> <span id="schoolDays">—</span></div>
+      </div>
+    </section>
+
+    <section class="card legend">
+      <div class="legend__item"><span class="swatch s-term1"></span>1. Dönem</div>
+      <div class="legend__item"><span class="swatch s-break"></span>Ara Tatil</div>
+      <div class="legend__item"><span class="swatch s-semester"></span>Yarıyıl Tatili</div>
+      <div class="legend__item"><span class="swatch s-term2"></span>2. Dönem</div>
+      <div class="legend__item"><span class="swatch s-summer"></span>Yaz Tatili</div>
+      <div class="legend__item"><span class="swatch s-holiday"></span>Resmî Tatil</div>
+      <div class="legend__item"><span class="swatch s-today"></span>Bugün</div>
+    </section>
+
+    <section id="calendar" class="calendar card">
+      <!-- Months injected by JS -->
+    </section>
+
+    <footer class="footer">
+      <div class="dev muted">developed by eylmz</div>
+    </footer>
+  </main>
+</body>
+</html>
